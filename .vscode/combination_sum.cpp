@@ -16,10 +16,10 @@ void getAllCombinations(vector<int>&arr, int idx, int tar, vector<vector<int>>&a
     }
     
    combin.push_back(arr[idx]);
-   getAllCombinations(arr, idx+1, tar-arr[idx], ans, combin);
-   getAllCombinations(arr, idx, tar-arr[idx], ans, combin);
+   getAllCombinations(arr, idx+1, tar-arr[idx], ans, combin);  // single
+   getAllCombinations(arr, idx, tar-arr[idx], ans, combin);    // multiple
    combin.pop_back();
-   getAllCombinations(arr, idx+1, tar, ans, combin);
+   getAllCombinations(arr, idx+1, tar, ans, combin);       // exclusion
 }
 vector<vector<int>> combinationSum(vector<int>& candidates, int target){
     vector<vector<int>> ans;

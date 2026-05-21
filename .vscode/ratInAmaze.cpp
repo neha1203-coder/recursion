@@ -33,3 +33,7 @@ int main(){
     }
     return 0;
 }
+
+
+//time complexity ----- O(4^n^2)
+// space complexity ----- O(n^2)
